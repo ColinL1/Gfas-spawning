@@ -1,0 +1,48 @@
+# Raw reads and reference files (downloaded separately, see the README in each folder)
+input_fq/*
+!input_fq/README.md
+gfas_ref/*
+!gfas_ref/README.md
+
+# Pipeline and analysis outputs: keep only the folder structure and READMEs
+results/**
+!results/**/
+!results/**/README.md
+work/*
+!work/README.md
+.nextflow/
+.nextflow.log*
+
+# Large / binary data files
+*.fq.gz
+*.fastq.gz
+*.bam
+*.bai
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Data package (downloaded copy)
+data/
+__pycache__/
+
+# Nextflow run leftovers in the launch directory
+.nextflow.pid
+null/
+trace*.txt
+timeline*.html
+report*.html
+nohup.out
+
+# R / Python / Jupyter
+Rplots.pdf
+.ipynb_checkpoints/
+
+# Local settings and secrets
+.env
+.claude/
