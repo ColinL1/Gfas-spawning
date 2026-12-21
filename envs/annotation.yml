@@ -1,0 +1,10 @@
+# Functional annotation (scripts/00_functional_annotation.sh); versions of the 2024 run
+name: annotation
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - mmseqs2=15.6f452
+  - python=3.11.9
+  - requests=2.32.2
+  - tqdm=4.66.4

@@ -1,0 +1,11 @@
+# Symbiont mapping (scripts/01_symbiont_mapping.sh)
+# samtools and ncbi-datasets-cli versions of the 2024 run were not recorded; any recent version works
+name: sym_mapping
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bowtie2=2.5.4
+  - seqkit=2.10.0
+  - samtools
+  - ncbi-datasets-cli
