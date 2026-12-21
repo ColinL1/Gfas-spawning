@@ -1,15 +1,14 @@
 # Raw reads and reference files (downloaded separately, see the README in each folder)
 input_fq/*
 !input_fq/README.md
+!input_fq/sra_runs.tsv
 gfas_ref/*
 !gfas_ref/README.md
 
-# Pipeline and analysis outputs: keep only the folder structure and READMEs
-results/**
-!results/**/
-!results/**/README.md
-work/*
-!work/README.md
+# Pipeline and analysis outputs (only results/README.md is tracked)
+results/*
+!results/README.md
+work/
 .nextflow/
 .nextflow.log*
 
