@@ -1,0 +1,43 @@
+sample	day	treatment	colony	sex	used_in_DESeq2	note
+Day0_1	0	baseline	1	male	no	excluded (unusual GC content)
+Day0_2	0	baseline	2	male	yes	
+Day0_3	0	baseline	3	male	yes	
+Day0_4	0	baseline	4	female	yes	
+Day0_5	0	baseline	5	female	yes	
+Day0_6	0	baseline	6	female	yes	
+Day1_C1	1	moonlight_control	1	male	yes	
+Day1_C2	1	moonlight_control	2	male	yes	
+Day1_C3	1	moonlight_control	3	male	yes	
+Day1_C4	1	moonlight_control	4	female	yes	
+Day1_C5	1	moonlight_control	5	female	yes	
+Day1_C6	1	moonlight_control	6	female	yes	
+Day1_T1	1	dark_cue	1	male	yes	
+Day1_T2	1	dark_cue	2	male	yes	
+Day1_T3	1	dark_cue	3	male	yes	
+Day1_T4	1	dark_cue	4	female	yes	
+Day1_T5	1	dark_cue	5	female	yes	
+Day1_T6	1	dark_cue	6	female	yes	
+Day3_C1	3	moonlight_control	1	male	yes	
+Day3_C2	3	moonlight_control	2	male	yes	
+Day3_C3	3	moonlight_control	3	male	yes	
+Day3_C4	3	moonlight_control	4	female	no	excluded (unusual GC content)
+Day3_C5	3	moonlight_control	5	female	yes	
+Day3_C6	3	moonlight_control	6	female	yes	
+Day3_T1	3	dark_cue	1	male	yes	
+Day3_T2	3	dark_cue	2	male	yes	
+Day3_T3	3	dark_cue	3	male	yes	
+Day3_T4	3	dark_cue	4	female	yes	
+Day3_T5	3	dark_cue	5	female	yes	
+Day3_T6	3	dark_cue	6	female	yes	
+Day5_C1	5	moonlight_control	1	male	yes	
+Day5_C2	5	moonlight_control	2	male	yes	
+Day5_C3	5	moonlight_control	3	male	yes	
+Day5_C4	5	moonlight_control	4	female	yes	
+Day5_C5	5	moonlight_control	5	female	yes	
+Day5_C6	5	moonlight_control	6	female	yes	
+Day5_T1	5	dark_cue	1	male	yes	
+Day5_T2	5	dark_cue	2	male	yes	
+Day5_T3	5	dark_cue	3	male	yes	
+Day5_T4	5	dark_cue	4	female	yes	
+Day5_T5	5	dark_cue	5	female	yes	
+Day5_T6	5	dark_cue	6	female	yes	

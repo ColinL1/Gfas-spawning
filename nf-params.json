@@ -1,0 +1,16 @@
+{
+    "input": "samplesheet.csv",
+    "outdir": "results",
+    "multiqc_title": "Gfas_spawning_RNASeq_2024",
+    "fasta": "gfas_ref/gfas_final_1.0.fasta",
+    "gff": "gfas_ref/gfas_1.0.genes.gff",
+    "transcript_fasta": "gfas_ref/gfas_1.0.transcripts.fasta",
+    "trimmer": "trimgalore",
+    "remove_ribo_rna": false,
+    "aligner": "star_salmon",
+    "pseudo_aligner": "salmon",
+    "skip_preseq": true,
+    "max_memory": "128.GB",
+    "max_cpus": 16,
+    "max_time": "240.h"
+}
