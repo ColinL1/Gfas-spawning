@@ -1,5 +1,5 @@
 # Symbiont mapping (scripts/01_symbiont_mapping.sh)
-# samtools and ncbi-datasets-cli versions of the 2024 run were not recorded; any recent version works
+# samtools and ncbi-datasets-cli: any recent version
 name: sym_mapping
 channels:
   - conda-forge

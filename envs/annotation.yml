@@ -1,4 +1,4 @@
-# Functional annotation (scripts/00_functional_annotation.sh); versions of the 2024 run
+# Functional annotation (scripts/00_functional_annotation.sh)
 name: annotation
 channels:
   - conda-forge
