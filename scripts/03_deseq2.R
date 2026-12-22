@@ -44,7 +44,8 @@ ann <- ann[, c("gene_id", "Uniprot_ID", "Short_Name", "Full_Name", "Organism",
                "GO", "GO_Name", "Pfam", "Pfam_Name", "annotation_origin")]
 
 ## Comparisons -----------------------------------------------------------------
-# keep: samples; num vs ref: Treatment contrast; day0_as_C: Day 0 samples count as control
+# keep: samples; num vs ref: Treatment contrast; day0_as_C: Day 0 samples count as control;
+# min_samples: filter is >= 10 counts in >= min_samples samples (default 3)
 
 day0 <- meta$Day == "Day0"
 sex_samples <- list(Male   = meta$Sex == "Male",
@@ -83,7 +84,8 @@ for (s in names(sex_samples)) {
 for (s in c("Male", "Female")) {
     cmp[[paste0("DarkVControl_AllDay_", s)]] <- list(
         keep = sex_samples[[s]],
-        design = ~Day + Treatment, num = "T", ref = "C", day0_as_C = TRUE)
+        design = ~Day + Treatment, num = "T", ref = "C", day0_as_C = TRUE,
+        min_samples = 4)    # 4, not 3: with Day 0 as control, gfas1.m1.1501 (0 counts in dark cue) would pass with log2FC -21
 }
 
 # used for GO only
@@ -108,7 +110,8 @@ run_cmp <- function(cm) {
 
     dds <- DESeqDataSetFromMatrix(cnt[, rownames(m)], m, design = cm$design)
     dds <- DESeq(dds, quiet = TRUE)
-    dds <- dds[rowSums(counts(dds) >= 10) >= 3, ]   # filter after fitting: >= 10 counts in >= 3 samples
+    min_samples <- if (is.null(cm$min_samples)) 3 else cm$min_samples
+    dds <- dds[rowSums(counts(dds) >= 10) >= min_samples, ]   # filter after fitting
 
     r <- results(dds, contrast = c("Treatment", cm$num, cm$ref), alpha = 0.05,
                  cooksCutoff = FALSE, independentFiltering = FALSE)
