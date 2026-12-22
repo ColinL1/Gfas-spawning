@@ -28,7 +28,7 @@ GENE_COUNTS    = RESULTS_DIR / "star_salmon" / "salmon.merged.gene_counts.tsv"
 GENE_TPM       = RESULTS_DIR / "star_salmon" / "salmon.merged.gene_tpm.tsv"
 SYMBIONT_STATS = RESULTS_DIR / "symbiont_mapping" / "mapping" / "stats.txt"     # 01_symbiont_mapping.sh
 
-OUT_DIR     = RESULTS_DIR / "paper_summary"
+OUT_DIR     = RESULTS_DIR / "qc_summary"
 FIGURES_DIR = OUT_DIR / "figures"
 TABLES_DIR  = OUT_DIR / "tables"
 PER_SAMPLE          = TABLES_DIR / "per_sample_statistics.csv"
