@@ -53,17 +53,17 @@ flowchart LR
     subgraph processing [Processing]
         direction TB
         nf[nf-core/rnaseq<br/>counts + QC]
-        s00[Functional annotation<br/>00_functional_annotation.sh]
-        s01[Symbiont mapping<br/>01_symbiont_mapping.sh]
+        s00["Functional annotation<br/>(00_functional_annotation.sh)"]
+        s01["Symbiont mapping<br/>(01_symbiont_mapping.sh)"]
     end
     subgraph analysis [Analysis]
         direction TB
-        s02[QC summary<br/>02_qc_summary.py]
-        s03[DESeq2<br/>03_deseq2.R]
+        s02["QC summary<br/>(02_qc_summary.py)"]
+        s03["DESeq2<br/>(03_deseq2.R)"]
     end
     subgraph figures [Figures and GO]
         direction TB
-        s04[Fig. 4, Supp. Figs. 6-7, 16-18, GO<br/>scripts 04-10]
+        s04["Fig. 4, Supp. Figs. 6-7, 16-18, GO<br/>(scripts 04-10)"]
     end
     inputs --> processing --> analysis --> figures
 ```
